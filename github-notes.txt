@@ -1,1 +1,2 @@
 ﻿This file was added in new-branch (GitHub)
+Second line of changes
